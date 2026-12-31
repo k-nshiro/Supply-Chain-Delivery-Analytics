@@ -1,0 +1,93 @@
+Order Region,Delivery Status,Orders
+Canada,Advance shipping,84
+Canada,Late delivery,153
+Canada,Shipping canceled,18
+Canada,Shipping on time,54
+Caribbean,Advance shipping,669
+Caribbean,Late delivery,1487
+Caribbean,Shipping canceled,131
+Caribbean,Shipping on time,519
+Central Africa,Advance shipping,115
+Central Africa,Late delivery,320
+Central Africa,Shipping canceled,23
+Central Africa,Shipping on time,98
+Central America,Advance shipping,2149
+Central America,Late delivery,5156
+Central America,Shipping canceled,395
+Central America,Shipping on time,1696
+Central Asia,Advance shipping,40
+Central Asia,Late delivery,102
+Central Asia,Shipping canceled,4
+Central Asia,Shipping on time,38
+East Africa,Advance shipping,135
+East Africa,Late delivery,348
+East Africa,Shipping canceled,24
+East Africa,Shipping on time,106
+East of USA,Advance shipping,520
+East of USA,Late delivery,1276
+East of USA,Shipping canceled,104
+East of USA,Shipping on time,423
+Eastern Asia,Advance shipping,782
+Eastern Asia,Late delivery,1818
+Eastern Asia,Shipping canceled,147
+Eastern Asia,Shipping on time,571
+Eastern Europe,Advance shipping,293
+Eastern Europe,Late delivery,723
+Eastern Europe,Shipping canceled,46
+Eastern Europe,Shipping on time,230
+North Africa,Advance shipping,247
+North Africa,Late delivery,578
+North Africa,Shipping canceled,51
+North Africa,Shipping on time,188
+Northern Europe,Advance shipping,891
+Northern Europe,Late delivery,1996
+Northern Europe,Shipping canceled,152
+Northern Europe,Shipping on time,677
+Oceania,Advance shipping,972
+Oceania,Late delivery,2382
+Oceania,Shipping canceled,187
+Oceania,Shipping on time,821
+South America,Advance shipping,1172
+South America,Late delivery,2696
+South America,Shipping canceled,241
+South America,Shipping on time,870
+South Asia,Advance shipping,762
+South Asia,Late delivery,1865
+South Asia,Shipping canceled,116
+South Asia,Shipping on time,592
+South of USA,Advance shipping,296
+South of USA,Late delivery,753
+South of USA,Shipping canceled,65
+South of USA,Shipping on time,231
+Southeast Asia,Advance shipping,1009
+Southeast Asia,Late delivery,2421
+Southeast Asia,Shipping canceled,183
+Southeast Asia,Shipping on time,743
+Southern Africa,Advance shipping,99
+Southern Africa,Late delivery,214
+Southern Africa,Shipping canceled,18
+Southern Africa,Shipping on time,67
+Southern Europe,Advance shipping,855
+Southern Europe,Late delivery,1895
+Southern Europe,Shipping canceled,153
+Southern Europe,Shipping on time,640
+US Center,Advance shipping,417
+US Center,Late delivery,1071
+US Center,Shipping canceled,83
+US Center,Shipping on time,364
+West Africa,Advance shipping,294
+West Africa,Late delivery,626
+West Africa,Shipping canceled,49
+West Africa,Shipping on time,254
+West Asia,Advance shipping,442
+West Asia,Late delivery,1132
+West Asia,Shipping canceled,87
+West Asia,Shipping on time,361
+West of USA,Advance shipping,609
+West of USA,Late delivery,1451
+West of USA,Shipping canceled,131
+West of USA,Shipping on time,476
+Western Europe,Advance shipping,2275
+Western Europe,Late delivery,5585
+Western Europe,Shipping canceled,447
+Western Europe,Shipping on time,1703

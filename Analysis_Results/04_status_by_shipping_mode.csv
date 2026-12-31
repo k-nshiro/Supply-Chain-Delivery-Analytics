@@ -1,0 +1,13 @@
+Shipping Mode,Delivery Status,Orders,Total_Orders,Percentage
+First Class,Late delivery,9602,10079,95.27
+First Class,Shipping canceled,477,10079,4.73
+Same Day,Late delivery,1648,3571,46.15
+Same Day,Shipping canceled,164,3571,4.59
+Same Day,Shipping on time,1759,3571,49.26
+Second Class,Late delivery,9803,12778,76.72
+Second Class,Shipping canceled,522,12778,4.09
+Second Class,Shipping on time,2453,12778,19.2
+Standard Class,Advance shipping,15127,39324,38.47
+Standard Class,Late delivery,14995,39324,38.13
+Standard Class,Shipping canceled,1692,39324,4.3
+Standard Class,Shipping on time,7510,39324,19.1

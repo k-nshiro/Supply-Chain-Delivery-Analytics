@@ -1,0 +1,93 @@
+Order Region,Shipping Mode,Orders,Total_Orders,Percentage
+Canada,First Class,58,309,18.77
+Canada,Same Day,12,309,3.88
+Canada,Second Class,55,309,17.8
+Canada,Standard Class,184,309,59.55
+Caribbean,First Class,415,2806,14.79
+Caribbean,Same Day,155,2806,5.52
+Caribbean,Second Class,541,2806,19.28
+Caribbean,Standard Class,1695,2806,60.41
+Central Africa,First Class,96,556,17.27
+Central Africa,Same Day,29,556,5.22
+Central Africa,Second Class,100,556,17.99
+Central Africa,Standard Class,331,556,59.53
+Central America,First Class,1448,9396,15.41
+Central America,Same Day,494,9396,5.26
+Central America,Second Class,1827,9396,19.44
+Central America,Standard Class,5627,9396,59.89
+Central Asia,First Class,19,184,10.33
+Central Asia,Same Day,16,184,8.7
+Central Asia,Second Class,43,184,23.37
+Central Asia,Standard Class,106,184,57.61
+East Africa,First Class,96,613,15.66
+East Africa,Same Day,36,613,5.87
+East Africa,Second Class,118,613,19.25
+East Africa,Standard Class,363,613,59.22
+East of USA,First Class,357,2323,15.37
+East of USA,Same Day,139,2323,5.98
+East of USA,Second Class,430,2323,18.51
+East of USA,Standard Class,1397,2323,60.14
+Eastern Asia,First Class,499,3318,15.04
+Eastern Asia,Same Day,182,3318,5.49
+Eastern Asia,Second Class,625,3318,18.84
+Eastern Asia,Standard Class,2012,3318,60.64
+Eastern Europe,First Class,212,1292,16.41
+Eastern Europe,Same Day,55,1292,4.26
+Eastern Europe,Second Class,261,1292,20.2
+Eastern Europe,Standard Class,764,1292,59.13
+North Africa,First Class,155,1064,14.57
+North Africa,Same Day,68,1064,6.39
+North Africa,Second Class,205,1064,19.27
+North Africa,Standard Class,636,1064,59.77
+Northern Europe,First Class,551,3716,14.83
+Northern Europe,Same Day,208,3716,5.6
+Northern Europe,Second Class,719,3716,19.35
+Northern Europe,Standard Class,2238,3716,60.23
+Oceania,First Class,596,4362,13.66
+Oceania,Same Day,282,4362,6.46
+Oceania,Second Class,883,4362,20.24
+Oceania,Standard Class,2601,4362,59.63
+South America,First Class,775,4979,15.57
+South America,Same Day,264,4979,5.3
+South America,Second Class,939,4979,18.86
+South America,Standard Class,3001,4979,60.27
+South Asia,First Class,543,3335,16.28
+South Asia,Same Day,174,3335,5.22
+South Asia,Second Class,669,3335,20.06
+South Asia,Standard Class,1949,3335,58.44
+South of USA,First Class,197,1345,14.65
+South of USA,Same Day,83,1345,6.17
+South of USA,Second Class,279,1345,20.74
+South of USA,Standard Class,786,1345,58.44
+Southeast Asia,First Class,682,4356,15.66
+Southeast Asia,Same Day,208,4356,4.78
+Southeast Asia,Second Class,844,4356,19.38
+Southeast Asia,Standard Class,2622,4356,60.19
+Southern Africa,First Class,65,398,16.33
+Southern Africa,Same Day,23,398,5.78
+Southern Africa,Second Class,55,398,13.82
+Southern Africa,Standard Class,255,398,64.07
+Southern Europe,First Class,525,3543,14.82
+Southern Europe,Same Day,207,3543,5.84
+Southern Europe,Second Class,671,3543,18.94
+Southern Europe,Standard Class,2140,3543,60.4
+US Center,First Class,328,1935,16.95
+US Center,Same Day,92,1935,4.75
+US Center,Second Class,387,1935,20.0
+US Center,Standard Class,1128,1935,58.29
+West Africa,First Class,145,1223,11.86
+West Africa,Same Day,78,1223,6.38
+West Africa,Second Class,237,1223,19.38
+West Africa,Standard Class,763,1223,62.39
+West Asia,First Class,329,2022,16.27
+West Asia,Same Day,97,2022,4.8
+West Asia,Second Class,405,2022,20.03
+West Asia,Standard Class,1191,2022,58.9
+West of USA,First Class,398,2667,14.92
+West of USA,Same Day,140,2667,5.25
+West of USA,Second Class,527,2667,19.76
+West of USA,Standard Class,1602,2667,60.07
+Western Europe,First Class,1590,10010,15.88
+Western Europe,Same Day,529,10010,5.28
+Western Europe,Second Class,1958,10010,19.56
+Western Europe,Standard Class,5933,10010,59.27

@@ -1,0 +1,200 @@
+Category Name,Delivery Status,Orders
+Accessories,Advance shipping,400
+Accessories,Late delivery,999
+Accessories,Shipping canceled,83
+Accessories,Shipping on time,271
+As Seen on TV!,Advance shipping,15
+As Seen on TV!,Late delivery,39
+As Seen on TV!,Shipping canceled,2
+As Seen on TV!,Shipping on time,12
+Baby,Advance shipping,49
+Baby,Late delivery,109
+Baby,Shipping canceled,9
+Baby,Shipping on time,40
+Baseball & Softball,Advance shipping,139
+Baseball & Softball,Late delivery,347
+Baseball & Softball,Shipping canceled,25
+Baseball & Softball,Shipping on time,117
+Basketball,Advance shipping,22
+Basketball,Late delivery,35
+Basketball,Shipping canceled,2
+Basketball,Shipping on time,5
+Books,Advance shipping,87
+Books,Late delivery,229
+Books,Shipping canceled,14
+Books,Shipping on time,75
+Boxing & MMA,Advance shipping,84
+Boxing & MMA,Late delivery,237
+Boxing & MMA,Shipping canceled,21
+Boxing & MMA,Shipping on time,79
+CDs,Advance shipping,67
+CDs,Late delivery,141
+CDs,Shipping canceled,8
+CDs,Shipping on time,55
+Cameras,Advance shipping,126
+Cameras,Late delivery,344
+Cameras,Shipping canceled,30
+Cameras,Shipping on time,92
+Camping & Hiking,Advance shipping,2821
+Camping & Hiking,Late delivery,6719
+Camping & Hiking,Shipping canceled,512
+Camping & Hiking,Shipping on time,2247
+Cardio Equipment,Advance shipping,2617
+Cardio Equipment,Late delivery,6206
+Cardio Equipment,Shipping canceled,498
+Cardio Equipment,Shipping on time,2034
+Children's Clothing,Advance shipping,157
+Children's Clothing,Late delivery,348
+Children's Clothing,Shipping canceled,30
+Children's Clothing,Shipping on time,117
+Cleats,Advance shipping,4617
+Cleats,Late delivery,11228
+Cleats,Shipping canceled,852
+Cleats,Shipping on time,3689
+Computers,Advance shipping,117
+Computers,Late delivery,224
+Computers,Shipping canceled,17
+Computers,Shipping on time,84
+Consumer Electronics,Advance shipping,101
+Consumer Electronics,Late delivery,238
+Consumer Electronics,Shipping canceled,22
+Consumer Electronics,Shipping on time,70
+Crafts,Advance shipping,104
+Crafts,Late delivery,271
+Crafts,Shipping canceled,26
+Crafts,Shipping on time,83
+DVDs,Advance shipping,115
+DVDs,Late delivery,259
+DVDs,Shipping canceled,24
+DVDs,Shipping on time,85
+Electronics,Advance shipping,712
+Electronics,Late delivery,1711
+Electronics,Shipping canceled,130
+Electronics,Shipping on time,508
+Fishing,Advance shipping,3524
+Fishing,Late delivery,8330
+Fishing,Shipping canceled,637
+Fishing,Shipping on time,2673
+Fitness Accessories,Advance shipping,69
+Fitness Accessories,Late delivery,174
+Fitness Accessories,Shipping canceled,13
+Fitness Accessories,Shipping on time,51
+Garden,Advance shipping,116
+Garden,Late delivery,270
+Garden,Shipping canceled,18
+Garden,Shipping on time,80
+Girls' Apparel,Advance shipping,282
+Girls' Apparel,Late delivery,659
+Girls' Apparel,Shipping canceled,63
+Girls' Apparel,Shipping on time,187
+Golf Apparel,Advance shipping,116
+Golf Apparel,Late delivery,229
+Golf Apparel,Shipping canceled,12
+Golf Apparel,Shipping on time,83
+Golf Bags & Carts,Advance shipping,12
+Golf Bags & Carts,Late delivery,42
+Golf Bags & Carts,Shipping on time,7
+Golf Balls,Advance shipping,350
+Golf Balls,Late delivery,787
+Golf Balls,Shipping canceled,71
+Golf Balls,Shipping on time,236
+Golf Gloves,Advance shipping,238
+Golf Gloves,Late delivery,598
+Golf Gloves,Shipping canceled,41
+Golf Gloves,Shipping on time,187
+Golf Shoes,Advance shipping,120
+Golf Shoes,Late delivery,291
+Golf Shoes,Shipping canceled,22
+Golf Shoes,Shipping on time,90
+Health and Beauty,Advance shipping,83
+Health and Beauty,Late delivery,202
+Health and Beauty,Shipping canceled,16
+Health and Beauty,Shipping on time,61
+Hockey,Advance shipping,155
+Hockey,Late delivery,327
+Hockey,Shipping canceled,26
+Hockey,Shipping on time,101
+Hunting & Shooting,Advance shipping,100
+Hunting & Shooting,Late delivery,245
+Hunting & Shooting,Shipping canceled,16
+Hunting & Shooting,Shipping on time,75
+Indoor/Outdoor Games,Advance shipping,3846
+Indoor/Outdoor Games,Late delivery,9113
+Indoor/Outdoor Games,Shipping canceled,711
+Indoor/Outdoor Games,Shipping on time,2953
+Kids' Golf Clubs,Advance shipping,82
+Kids' Golf Clubs,Late delivery,199
+Kids' Golf Clubs,Shipping canceled,25
+Kids' Golf Clubs,Shipping on time,67
+Lacrosse,Advance shipping,75
+Lacrosse,Late delivery,205
+Lacrosse,Shipping canceled,14
+Lacrosse,Shipping on time,47
+Men's Clothing,Advance shipping,51
+Men's Clothing,Late delivery,113
+Men's Clothing,Shipping canceled,10
+Men's Clothing,Shipping on time,34
+Men's Footwear,Advance shipping,4332
+Men's Footwear,Late delivery,10247
+Men's Footwear,Shipping canceled,829
+Men's Footwear,Shipping on time,3375
+Men's Golf Clubs,Advance shipping,83
+Men's Golf Clubs,Late delivery,135
+Men's Golf Clubs,Shipping canceled,8
+Men's Golf Clubs,Shipping on time,54
+Music,Advance shipping,97
+Music,Late delivery,248
+Music,Shipping canceled,17
+Music,Shipping on time,72
+Pet Supplies,Advance shipping,91
+Pet Supplies,Late delivery,290
+Pet Supplies,Shipping canceled,20
+Pet Supplies,Shipping on time,91
+Shop By Sport,Advance shipping,2344
+Shop By Sport,Late delivery,5582
+Shop By Sport,Shipping canceled,436
+Shop By Sport,Shipping on time,1774
+Soccer,Advance shipping,28
+Soccer,Late delivery,74
+Soccer,Shipping canceled,2
+Soccer,Shipping on time,32
+Sporting Goods,Advance shipping,83
+Sporting Goods,Late delivery,198
+Sporting Goods,Shipping canceled,21
+Sporting Goods,Shipping on time,55
+Strength Training,Advance shipping,22
+Strength Training,Late delivery,64
+Strength Training,Shipping canceled,2
+Strength Training,Shipping on time,23
+Tennis & Racquet,Advance shipping,65
+Tennis & Racquet,Late delivery,182
+Tennis & Racquet,Shipping canceled,14
+Tennis & Racquet,Shipping on time,66
+Toys,Advance shipping,123
+Toys,Late delivery,291
+Toys,Shipping canceled,22
+Toys,Shipping on time,93
+Trade-In,Advance shipping,232
+Trade-In,Late delivery,534
+Trade-In,Shipping canceled,47
+Trade-In,Shipping on time,151
+Video Games,Advance shipping,190
+Video Games,Late delivery,455
+Video Games,Shipping canceled,34
+Video Games,Shipping on time,159
+Water Sports,Advance shipping,3131
+Water Sports,Late delivery,7568
+Water Sports,Shipping canceled,584
+Water Sports,Shipping on time,2475
+Women's Apparel,Advance shipping,4156
+Women's Apparel,Late delivery,9723
+Women's Apparel,Shipping canceled,781
+Women's Apparel,Shipping on time,3209
+Women's Clothing,Advance shipping,145
+Women's Clothing,Late delivery,367
+Women's Clothing,Shipping canceled,19
+Women's Clothing,Shipping on time,119
+Women's Golf Clubs,Advance shipping,47
+Women's Golf Clubs,Late delivery,97
+Women's Golf Clubs,Shipping canceled,11
+Women's Golf Clubs,Shipping on time,26

@@ -1,0 +1,13 @@
+Customer Segment,Delivery Status,Orders,Total_Orders,Percentage
+Consumer,Advance shipping,7824,34119,22.93
+Consumer,Late delivery,18672,34119,54.73
+Consumer,Shipping canceled,1505,34119,4.41
+Consumer,Shipping on time,6118,34119,17.93
+Corporate,Advance shipping,4621,19856,23.27
+Corporate,Late delivery,10871,19856,54.75
+Corporate,Shipping canceled,839,19856,4.23
+Corporate,Shipping on time,3525,19856,17.75
+Home Office,Advance shipping,2682,11777,22.77
+Home Office,Late delivery,6505,11777,55.23
+Home Office,Shipping canceled,511,11777,4.34
+Home Office,Shipping on time,2079,11777,17.65

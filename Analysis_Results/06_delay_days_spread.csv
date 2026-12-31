@@ -1,0 +1,14 @@
+Shipping Mode,Delay_Days,Orders
+First Class,1,9602
+Same Day,0,1759
+Same Day,1,1648
+Second Class,0,2453
+Second Class,1,2422
+Second Class,2,2473
+Second Class,3,2452
+Second Class,4,2456
+Standard Class,-2,7610
+Standard Class,-1,7517
+Standard Class,0,7510
+Standard Class,1,7458
+Standard Class,2,7537

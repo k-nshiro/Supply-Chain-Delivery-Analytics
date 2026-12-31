@@ -1,0 +1,13 @@
+Customer Segment,Delivery Status,Orders
+Consumer,Advance shipping,7824
+Consumer,Late delivery,18672
+Consumer,Shipping canceled,1505
+Consumer,Shipping on time,6118
+Corporate,Advance shipping,4621
+Corporate,Late delivery,10871
+Corporate,Shipping canceled,839
+Corporate,Shipping on time,3525
+Home Office,Advance shipping,2682
+Home Office,Late delivery,6505
+Home Office,Shipping canceled,511
+Home Office,Shipping on time,2079

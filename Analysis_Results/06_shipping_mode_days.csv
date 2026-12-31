@@ -1,0 +1,5 @@
+Shipping Mode,Days for shipping (real),Days for shipment (scheduled),Delay_Days
+Second Class,4.0,2.0,2.0
+First Class,2.0,1.0,1.0
+Same Day,0.48,0.0,0.48
+Standard Class,3.99,4.0,-0.01

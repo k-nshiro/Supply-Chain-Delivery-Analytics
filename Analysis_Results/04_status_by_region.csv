@@ -1,0 +1,93 @@
+Order Region,Delivery Status,Orders,Total_Orders,Percentage
+Canada,Advance shipping,84,309,27.18
+Canada,Late delivery,153,309,49.51
+Canada,Shipping canceled,18,309,5.83
+Canada,Shipping on time,54,309,17.48
+Caribbean,Advance shipping,669,2806,23.84
+Caribbean,Late delivery,1487,2806,52.99
+Caribbean,Shipping canceled,131,2806,4.67
+Caribbean,Shipping on time,519,2806,18.5
+Central Africa,Advance shipping,115,556,20.68
+Central Africa,Late delivery,320,556,57.55
+Central Africa,Shipping canceled,23,556,4.14
+Central Africa,Shipping on time,98,556,17.63
+Central America,Advance shipping,2149,9396,22.87
+Central America,Late delivery,5156,9396,54.87
+Central America,Shipping canceled,395,9396,4.2
+Central America,Shipping on time,1696,9396,18.05
+Central Asia,Advance shipping,40,184,21.74
+Central Asia,Late delivery,102,184,55.43
+Central Asia,Shipping canceled,4,184,2.17
+Central Asia,Shipping on time,38,184,20.65
+East Africa,Advance shipping,135,613,22.02
+East Africa,Late delivery,348,613,56.77
+East Africa,Shipping canceled,24,613,3.92
+East Africa,Shipping on time,106,613,17.29
+East of USA,Advance shipping,520,2323,22.38
+East of USA,Late delivery,1276,2323,54.93
+East of USA,Shipping canceled,104,2323,4.48
+East of USA,Shipping on time,423,2323,18.21
+Eastern Asia,Advance shipping,782,3318,23.57
+Eastern Asia,Late delivery,1818,3318,54.79
+Eastern Asia,Shipping canceled,147,3318,4.43
+Eastern Asia,Shipping on time,571,3318,17.21
+Eastern Europe,Advance shipping,293,1292,22.68
+Eastern Europe,Late delivery,723,1292,55.96
+Eastern Europe,Shipping canceled,46,1292,3.56
+Eastern Europe,Shipping on time,230,1292,17.8
+North Africa,Advance shipping,247,1064,23.21
+North Africa,Late delivery,578,1064,54.32
+North Africa,Shipping canceled,51,1064,4.79
+North Africa,Shipping on time,188,1064,17.67
+Northern Europe,Advance shipping,891,3716,23.98
+Northern Europe,Late delivery,1996,3716,53.71
+Northern Europe,Shipping canceled,152,3716,4.09
+Northern Europe,Shipping on time,677,3716,18.22
+Oceania,Advance shipping,972,4362,22.28
+Oceania,Late delivery,2382,4362,54.61
+Oceania,Shipping canceled,187,4362,4.29
+Oceania,Shipping on time,821,4362,18.82
+South America,Advance shipping,1172,4979,23.54
+South America,Late delivery,2696,4979,54.15
+South America,Shipping canceled,241,4979,4.84
+South America,Shipping on time,870,4979,17.47
+South Asia,Advance shipping,762,3335,22.85
+South Asia,Late delivery,1865,3335,55.92
+South Asia,Shipping canceled,116,3335,3.48
+South Asia,Shipping on time,592,3335,17.75
+South of USA,Advance shipping,296,1345,22.01
+South of USA,Late delivery,753,1345,55.99
+South of USA,Shipping canceled,65,1345,4.83
+South of USA,Shipping on time,231,1345,17.17
+Southeast Asia,Advance shipping,1009,4356,23.16
+Southeast Asia,Late delivery,2421,4356,55.58
+Southeast Asia,Shipping canceled,183,4356,4.2
+Southeast Asia,Shipping on time,743,4356,17.06
+Southern Africa,Advance shipping,99,398,24.87
+Southern Africa,Late delivery,214,398,53.77
+Southern Africa,Shipping canceled,18,398,4.52
+Southern Africa,Shipping on time,67,398,16.83
+Southern Europe,Advance shipping,855,3543,24.13
+Southern Europe,Late delivery,1895,3543,53.49
+Southern Europe,Shipping canceled,153,3543,4.32
+Southern Europe,Shipping on time,640,3543,18.06
+US Center,Advance shipping,417,1935,21.55
+US Center,Late delivery,1071,1935,55.35
+US Center,Shipping canceled,83,1935,4.29
+US Center,Shipping on time,364,1935,18.81
+West Africa,Advance shipping,294,1223,24.04
+West Africa,Late delivery,626,1223,51.19
+West Africa,Shipping canceled,49,1223,4.01
+West Africa,Shipping on time,254,1223,20.77
+West Asia,Advance shipping,442,2022,21.86
+West Asia,Late delivery,1132,2022,55.98
+West Asia,Shipping canceled,87,2022,4.3
+West Asia,Shipping on time,361,2022,17.85
+West of USA,Advance shipping,609,2667,22.83
+West of USA,Late delivery,1451,2667,54.41
+West of USA,Shipping canceled,131,2667,4.91
+West of USA,Shipping on time,476,2667,17.85
+Western Europe,Advance shipping,2275,10010,22.73
+Western Europe,Late delivery,5585,10010,55.79
+Western Europe,Shipping canceled,447,10010,4.47
+Western Europe,Shipping on time,1703,10010,17.01
